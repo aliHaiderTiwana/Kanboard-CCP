@@ -1,0 +1,6 @@
+digraph G {
+ node [shape=box, style="rounded,filled", fillcolor="#e7f4f3",fontname="Helvetica"];
+ label="SubtaskStatusModel.toggleStatus   |   11 nodes, 13 edges, V(G) = 4";
+ A [label="Start"]; B [label="Read subtask"]; C [label="Next status and fields"]; D [label="Unassigned?",shape=diamond]; E [label="Logged in?",shape=diamond]; F [label="Assign user"]; G [label="Toggle timer"]; H [label="Saved?",shape=diamond]; I [label="Return status"]; J [label="Return false"]; K [label="Exit"];
+ A->B->C->D; D->E [label="yes"]; D->G [label="no"]; E->F [label="yes"]; E->G [label="no"]; F->G; G->H; H->I [label="yes"]; H->J [label="no"]; I->K; J->K;
+}

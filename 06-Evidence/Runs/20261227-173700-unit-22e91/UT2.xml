@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="KanboardTests\units\Model\SubtaskStatusModelTest" file="/tmp/kb/tests/units/Model/SubtaskStatusModelTest.php" tests="3" assertions="52" errors="0" failures="0" skipped="0" time="1.090130">
+    <testcase name="testToggleStatusWithoutSession" file="/tmp/kb/tests/units/Model/SubtaskStatusModelTest.php" line="13" class="KanboardTests\units\Model\SubtaskStatusModelTest" classname="KanboardTests.units.Model.SubtaskStatusModelTest" assertions="22" time="1.074602"/>
+    <testcase name="testToggleStatusWithSession" file="/tmp/kb/tests/units/Model/SubtaskStatusModelTest.php" line="56" class="KanboardTests\units\Model\SubtaskStatusModelTest" classname="KanboardTests.units.Model.SubtaskStatusModelTest" assertions="22" time="0.008933"/>
+    <testcase name="testCloseAll" file="/tmp/kb/tests/units/Model/SubtaskStatusModelTest.php" line="102" class="KanboardTests\units\Model\SubtaskStatusModelTest" classname="KanboardTests.units.Model.SubtaskStatusModelTest" assertions="8" time="0.006595"/>
+  </testsuite>
+</testsuites>

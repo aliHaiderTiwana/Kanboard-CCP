@@ -1,0 +1,22 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:38:03+05:00,black,BB-01,FR-51,Decision table,"createTask with title=True, project=True","[True, 1]","[True, 1]",PASS,BB-01.json
+2026-12-27T17:38:04+05:00,black,BB-02,FR-51,Decision table,"createTask with title=True, project=False","[False, 0]","[False, 0]",PASS,BB-02.json
+2026-12-27T17:38:04+05:00,black,BB-03,FR-51,Decision table,"createTask with title=False, project=True","[False, 0]","[False, 0]",PASS,BB-03.json
+2026-12-27T17:38:05+05:00,black,BB-04,FR-51,Decision table,"createTask with title=False, project=False","[False, 0]","[False, 0]",PASS,BB-04.json
+2026-12-27T17:38:05+05:00,black,BB-05,FR-52,Valid equivalence class,Read the returned identifier,1,1,PASS,BB-05.json
+2026-12-27T17:38:05+05:00,black,BB-06,FR-54,Valid equivalence class,Read title and project for saved ID,"['Review', 1]","['Review', 1]",PASS,BB-06.json
+2026-12-27T17:38:05+05:00,black,BB-07,FR-55,Invalid equivalence class,Read a known unused ID,None,None,PASS,BB-07.json
+2026-12-27T17:38:05+05:00,black,BB-08,FR-51,Proposed negative check,Submit an empty task title. Confirm requirement before filing.,False,False,PASS,BB-08.json
+2026-12-27T17:38:05+05:00,black,BB-09,FR-54,Equivalence partitioning,Round-trip title A,A,A,PASS,BB-09.json
+2026-12-27T17:38:06+05:00,black,BB-10,FR-54,Equivalence partitioning,Round-trip title Sprint 42,Sprint 42,Sprint 42,PASS,BB-10.json
+2026-12-27T17:38:06+05:00,black,BB-11,FR-54,Equivalence partitioning,Round-trip title QA – مرحبا,QA – مرحبا,QA – مرحبا,PASS,BB-11.json
+2026-12-27T17:38:06+05:00,black,BB-12,FR-11,State transition,Move Review to another column and read it back,True,True,PASS,BB-12.json
+2026-12-27T17:38:07+05:00,black,BB-13,FR-28,State transition,Set active status to 0 and check both lists,"[True, 0, True, False]","[True, 0, True, False]",PASS,BB-13.json
+2026-12-27T17:38:07+05:00,black,BB-14,FR-28,State transition,Set active status to 1 and check both lists,"[True, 1, True, False]","[True, 1, True, False]",PASS,BB-14.json
+2026-12-27T17:38:08+05:00,black,BB-15,FR-28,State transition,Set active status to 0 and check both lists,"[True, 0, True, False]","[True, 0, True, False]",PASS,BB-15.json
+2026-12-27T17:38:08+05:00,black,BB-16,FR-32,State partition,Create subtask with state 0,0,0,PASS,BB-16.json
+2026-12-27T17:38:08+05:00,black,BB-17,FR-32,State partition,Create subtask with state 1,1,1,PASS,BB-17.json
+2026-12-27T17:38:09+05:00,black,BB-18,FR-32,State partition,Create subtask with state 2,2,2,PASS,BB-18.json
+2026-12-27T17:38:09+05:00,black,BB-19,FR-29,State transition,Close a parent with three different child states,"[2, 2, 2]","[2, 2, 2]",PASS,BB-19.json
+2026-12-27T17:38:09+05:00,black,BB-20,FR-33,Sequence,Compare subtask order after closing the parent,"[1, 2, 3]","[1, 2, 3]",PASS,BB-20.json
+2026-12-27T17:38:10+05:00,black,BB-21,FR-38,Data round-trip,Edit two subtasks and total estimated 2+3 and spent 1+2 hours,"[5, 3]","[5.0, 3.0]",PASS,BB-21.json

@@ -1,0 +1,8 @@
+{
+  "id": "SYS-03",
+  "time": "2026-12-27T17:39:06+05:00",
+  "steps": "Close the card and reload board HTML",
+  "expected": false,
+  "actual": false,
+  "status": "PASS"
+}

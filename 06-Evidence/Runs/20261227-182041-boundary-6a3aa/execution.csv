@@ -1,0 +1,4 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T18:23:44+05:00,boundary,BVA-01,FR-12,Boundary value analysis,Add one card so the column has 1 card(s). Compare to limit 2.,No limit warning,Actual observation,PASS,BVA-01.json
+2026-12-27T18:26:51+05:00,boundary,BVA-02,FR-12,Boundary value analysis,Add one card so the column has 2 card(s). Compare to limit 2.,Red warning at the limit,"The column reached its configured task limit of 2/2. However, no red background warning appeared upon reaching the limit.",FAIL,BVA-02.json
+2026-12-27T18:28:27+05:00,boundary,BVA-03,Exploratory,Boundary value analysis,Add one card so the column has 3 card(s). Compare to limit 2.,Observe behavior above the limit. Do not assume rejection.,"The third task was successfully created. When the task count exceeded the configured limit of two, the board background turned red. No warning was displayed when the task count was exactly two.",REVIEW,BVA-03.json

@@ -1,0 +1,8 @@
+{
+  "id": "UAT-04",
+  "time": "2026-12-27T20:07:30+05:00",
+  "steps": "Drag Review to another column and reload.",
+  "expected": "Exactly one Review in the destination.",
+  "actual": "The Review task was successfully moved from Backlog to Work in progress. Its new position was retained after refreshing the browser without creating duplicate tasks.",
+  "status": "PASS"
+}

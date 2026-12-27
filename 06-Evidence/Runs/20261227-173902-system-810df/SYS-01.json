@@ -1,0 +1,8 @@
+{
+  "id": "SYS-01",
+  "time": "2026-12-27T17:39:05+05:00",
+  "steps": "Use the clean fixture account and request its dashboard",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "BB-05",
+  "time": "2026-12-27T17:38:05+05:00",
+  "steps": "Read the returned identifier",
+  "expected": 1,
+  "actual": 1,
+  "status": "PASS"
+}

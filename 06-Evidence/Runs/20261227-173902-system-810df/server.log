@@ -1,0 +1,56 @@
+[Sun Dec 27 12:39:03 2026] PHP 8.4.29 Development Server (http://127.0.0.1:8088) started
+[Sun Dec 27 12:39:03 2026] 127.0.0.1:34166 Accepted
+[Sun Dec 27 12:39:03 2026] 127.0.0.1:34166 Closed without sending a request; it was probably just an unused speculative preconnection
+[Sun Dec 27 12:39:03 2026] 127.0.0.1:34166 Closing
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34174 Accepted
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34174 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34174 Closing
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34182 Accepted
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34182 [302]: GET /
+[Sun Dec 27 12:39:04 2026] 127.0.0.1:34182 Closing
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34196 Accepted
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34196 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34196 Closing
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34204 Accepted
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34204 [302]: POST /?[omitted]
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34204 Closing
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34216 Accepted
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34216 [200]: GET /
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34216 Closing
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34226 Accepted
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34226 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:05 2026] 127.0.0.1:34226 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34242 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34242 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34242 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34246 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34246 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34246 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34254 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34254 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34254 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34268 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34268 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34268 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34282 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34282 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34282 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34288 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34288 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34288 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34294 Accepted
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34294 [302]: GET /
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34294 Closing
+[Sun Dec 27 12:39:06 2026] 127.0.0.1:34310 Accepted
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34310 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34310 Closing
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34326 Accepted
+[Sun Dec 27 12:39:07 2026] Kanboard: user admin authentication failure with IP address: 127.0.0.1
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34326 [200]: POST /?[omitted]
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34326 Closing
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34334 Accepted
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34334 [302]: GET /?[omitted]
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34334 Closing
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34346 Accepted
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34346 [200]: GET /?[omitted]
+[Sun Dec 27 12:39:07 2026] 127.0.0.1:34346 Closing

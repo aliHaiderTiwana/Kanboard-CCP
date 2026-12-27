@@ -1,0 +1,14 @@
+{
+  "id": "IT-03",
+  "time": "2026-12-27T17:38:39+05:00",
+  "steps": "Compare closed status from API and SQLite",
+  "expected": [
+    0,
+    0
+  ],
+  "actual": [
+    0,
+    0
+  ],
+  "status": "PASS"
+}

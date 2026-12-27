@@ -1,0 +1,8 @@
+{
+  "id": "RG-01",
+  "time": "2026-12-27T17:40:17+05:00",
+  "steps": "Move the task to another column",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "REL-2",
+  "time": "2026-12-27T17:45:15+05:00",
+  "steps": "Compare IDs, titles, state and assignee after restart 2 of the isolated container",
+  "expected": [
+    50,
+    true
+  ],
+  "actual": [
+    50,
+    true
+  ],
+  "status": "PASS"
+}

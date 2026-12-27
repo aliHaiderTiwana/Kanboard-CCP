@@ -1,0 +1,8 @@
+{
+  "id": "UAT-02",
+  "time": "2026-12-27T20:03:52+05:00",
+  "steps": "Choose a member and two tags. Save and reopen.",
+  "expected": "Assignee and both tags retained.",
+  "actual": "The Review task was successfully assigned to Abdullah. Both Testing and Documentation tags were retained after saving and refreshing the application.",
+  "status": "PASS"
+}

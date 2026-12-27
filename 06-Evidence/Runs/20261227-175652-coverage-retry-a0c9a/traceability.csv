@@ -1,0 +1,18 @@
+﻿requirement,id,technique,status,evidence
+FR-28,WB-01,Basis path,PASS,WB-01.json
+FR-28,WB-02,Basis path,PASS,WB-02.json
+FR-28,WB-03,Basis path,PASS,WB-03.json
+FR-32,WB-04,Basis path,PASS,WB-04.json
+FR-32,WB-05,Basis path,PASS,WB-05.json
+FR-32,WB-06,Basis path,PASS,WB-06.json
+FR-32,WB-07,Basis path,PASS,WB-07.json
+Measurement,MEASURE-task,Xdebug,MEASURED,task-coverage.json
+Measurement,MEASURE-subtask,Xdebug,MEASURED,subtask-coverage.json
+Upstream rerun,COV-01,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-02,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-03,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-04,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-05,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-06,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-07,PHPUnit,PASS,COV.xml
+Upstream rerun,COV-08,PHPUnit,PASS,COV.xml

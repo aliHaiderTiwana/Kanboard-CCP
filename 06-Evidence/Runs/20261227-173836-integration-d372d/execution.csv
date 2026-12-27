@@ -1,0 +1,4 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:38:39+05:00,integration,IT-01,FR-56,API to SQLite,Create a task and read its row independently via PDO,"[1, 1, 'Write through API']","[1, 1, 'Write through API']",PASS,IT-01.json
+2026-12-27T17:38:39+05:00,integration,IT-02,FR-56,Data integrity,Run SQLite integrity_check and inspect four tables,"['ok', True]","['ok', True]",PASS,IT-02.json
+2026-12-27T17:38:39+05:00,integration,IT-03,FR-28 FR-56,Status persistence,Compare closed status from API and SQLite,"[0, 0]","[0, 0]",PASS,IT-03.json

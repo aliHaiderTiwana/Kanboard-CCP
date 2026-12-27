@@ -1,0 +1,8 @@
+{
+  "id": "ENV-white",
+  "time": "2026-12-27T17:37:33+05:00",
+  "steps": "Resolve prerequisite and repeat phase",
+  "expected": "Runnable",
+  "actual": "no element found: line 1, column 0",
+  "status": "BLOCKED"
+}

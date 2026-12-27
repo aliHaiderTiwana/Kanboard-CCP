@@ -1,0 +1,37 @@
+[Sun Dec 27 12:40:14 2026] PHP 8.4.29 Development Server (http://127.0.0.1:8088) started
+[Sun Dec 27 12:40:15 2026] 127.0.0.1:44852 Accepted
+[Sun Dec 27 12:40:15 2026] 127.0.0.1:44852 Closed without sending a request; it was probably just an unused speculative preconnection
+[Sun Dec 27 12:40:15 2026] 127.0.0.1:44852 Closing
+[Sun Dec 27 12:40:15 2026] 127.0.0.1:44858 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44858 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44858 Closing
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44866 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44866 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44866 Closing
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44870 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44870 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44870 Closing
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44884 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44884 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44884 Closing
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44892 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44892 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44892 Closing
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44900 Accepted
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44900 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:16 2026] 127.0.0.1:44900 Closing
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44910 Accepted
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44910 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44910 Closing
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44916 Accepted
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44916 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44916 Closing
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44924 Accepted
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44924 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44924 Closing
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44932 Accepted
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44932 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44932 Closing
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44944 Accepted
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44944 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:40:17 2026] 127.0.0.1:44944 Closing

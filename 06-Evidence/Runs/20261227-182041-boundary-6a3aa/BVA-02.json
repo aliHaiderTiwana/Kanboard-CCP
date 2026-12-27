@@ -1,0 +1,8 @@
+{
+  "id": "BVA-02",
+  "time": "2026-12-27T18:26:51+05:00",
+  "steps": "Add one card so the column has 2 card(s). Compare to limit 2.",
+  "expected": "Red warning at the limit",
+  "actual": "The column reached its configured task limit of 2/2. However, no red background warning appeared upon reaching the limit.",
+  "status": "FAIL"
+}

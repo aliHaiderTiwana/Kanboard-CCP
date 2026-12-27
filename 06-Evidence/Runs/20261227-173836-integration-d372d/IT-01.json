@@ -1,0 +1,16 @@
+{
+  "id": "IT-01",
+  "time": "2026-12-27T17:38:39+05:00",
+  "steps": "Create a task and read its row independently via PDO",
+  "expected": [
+    1,
+    1,
+    "Write through API"
+  ],
+  "actual": [
+    1,
+    1,
+    "Write through API"
+  ],
+  "status": "PASS"
+}

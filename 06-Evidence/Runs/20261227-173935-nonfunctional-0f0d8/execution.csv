@@ -1,0 +1,2 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:39:38+05:00,nonfunctional,ENV-nonfunctional,Environment,Readiness,Resolve prerequisite and repeat phase,Runnable,"Expected positive fixture ID, received False",BLOCKED,ENV-nonfunctional.json

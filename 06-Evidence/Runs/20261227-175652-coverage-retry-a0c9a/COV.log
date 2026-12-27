@@ -1,0 +1,29 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.29 with Xdebug 3.5.3
+Configuration: /kit/coverage.xml
+
+........                                                            8 / 8 (100%)
+
+Time: 00:01.357, Memory: 26.00 MB
+
+OK (8 tests, 124 assertions)
+
+Generating code coverage report in Clover XML format ... done [00:00.002]
+
+Generating code coverage report in HTML format ... done [00:00.012]
+
+
+Code Coverage Report:
+  2026-12-27 12:56:56
+
+ Summary:
+  Classes:  0.00% (0/2)
+  Methods: 75.00% (9/12)
+  Lines:   82.76% (48/58)
+
+Kanboard\Model\SubtaskStatusModel
+  Methods:  50.00% ( 2/ 4)   Lines:  65.38% ( 17/ 26)
+Kanboard\Model\TaskStatusModel
+  Methods:  87.50% ( 7/ 8)   Lines:  96.88% ( 31/ 32)
+

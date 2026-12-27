@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/run.py", line 21, in one
+    (upstream if name=='upstream' else AUTO[name])(r,lab)
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/structural.py", line 72, in white
+    junit(l,'COV','/kit/coverage.xml',[],'Upstream rerun',
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/core.py", line 142, in junit
+    cases=list(ET.parse(path).iter('testcase')) if path.is_file() else []
+  File "/usr/lib/python3.10/xml/etree/ElementTree.py", line 1222, in parse
+    tree.parse(source, parser)
+  File "/usr/lib/python3.10/xml/etree/ElementTree.py", line 580, in parse
+    self._root = parser._parse_whole(source)
+xml.etree.ElementTree.ParseError: no element found: line 1, column 0

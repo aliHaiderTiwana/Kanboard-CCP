@@ -1,0 +1,8 @@
+{
+  "id": "PERF-01",
+  "time": "2026-12-27T17:45:23+05:00",
+  "steps": "After 3 warm-ups, time 30 sequential loopback getTask calls. Nearest-rank p95.",
+  "expected": "Proposed p95 <= 500 ms",
+  "actual": "6.55 ms",
+  "status": "PASS"
+}

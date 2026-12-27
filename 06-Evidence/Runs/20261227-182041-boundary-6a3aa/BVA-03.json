@@ -1,0 +1,8 @@
+{
+  "id": "BVA-03",
+  "time": "2026-12-27T18:28:27+05:00",
+  "steps": "Add one card so the column has 3 card(s). Compare to limit 2.",
+  "expected": "Observe behavior above the limit. Do not assume rejection.",
+  "actual": "The third task was successfully created. When the task count exceeded the configured limit of two, the board background turned red. No warning was displayed when the task count was exactly two.",
+  "status": "REVIEW"
+}

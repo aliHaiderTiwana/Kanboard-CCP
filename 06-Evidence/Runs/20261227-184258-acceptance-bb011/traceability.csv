@@ -1,0 +1,8 @@
+﻿requirement,id,technique,status,evidence
+FR-08 FR-17,UAT-01,Acceptance walkthrough,PASS,UAT-01.json
+FR-21,UAT-02,Acceptance walkthrough,PASS,UAT-02.json
+FR-31 FR-32,UAT-03,Acceptance walkthrough,PASS,UAT-03.json
+FR-11,UAT-04,Acceptance walkthrough,PASS,UAT-04.json
+FR-28 FR-29,UAT-05,Acceptance walkthrough,PASS,UAT-05.json
+FR-41,UAT-06,Acceptance walkthrough,PASS,UAT-06.json
+UC-02,UAT-07,Acceptance walkthrough,PASS,UAT-07.json

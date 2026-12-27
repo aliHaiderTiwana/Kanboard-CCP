@@ -1,0 +1,2413 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "createProject",
+      "params": {
+        "name": "Black box"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 1
+    },
+    "ms": 505.33,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [],
+      "id": 2
+    },
+    "ms": 5.65,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "createTask",
+      "params": {
+        "title": "Review",
+        "project_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 3
+    },
+    "ms": 28.14,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 4
+    },
+    "ms": 4.31,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 5
+    },
+    "ms": 3.83,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "createTask",
+      "params": {
+        "title": "Review"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "Wrong number of arguments"
+      },
+      "id": 6
+    },
+    "ms": 3.44,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 7
+    },
+    "ms": 3.56,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 8
+    },
+    "ms": 3.61,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "method": "createTask",
+      "params": {
+        "project_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "Wrong number of arguments"
+      },
+      "id": 9
+    },
+    "ms": 3.33,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 10
+    },
+    "ms": 5.32,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 11,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 11
+    },
+    "ms": 6.25,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 12,
+      "method": "createTask",
+      "params": []
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "Wrong number of arguments"
+      },
+      "id": 12
+    },
+    "ms": 4.22,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 13,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375083,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375083,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 13
+    },
+    "ms": 4.61,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 14,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375083,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375083,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 14
+    },
+    "ms": 4.56,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 15,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375083,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375083,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 15
+    },
+    "ms": 3.45,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 16,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375083,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375083,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 16
+    },
+    "ms": 4.25,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 17,
+      "method": "getTask",
+      "params": {
+        "task_id": 9999999
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": null,
+      "id": 17
+    },
+    "ms": 4.7,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 18,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": ""
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": false,
+      "id": 18
+    },
+    "ms": 3.72,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 19,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "A"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 2,
+      "id": 19
+    },
+    "ms": 14.35,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 20,
+      "method": "getTask",
+      "params": {
+        "task_id": 2
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 2,
+        "title": "A",
+        "description": "",
+        "date_creation": 1798375085,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 2,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375085,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375085,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=2",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 20
+    },
+    "ms": 3.89,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 21,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "Sprint 42"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 3,
+      "id": 21
+    },
+    "ms": 14.64,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 22,
+      "method": "getTask",
+      "params": {
+        "task_id": 3
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 3,
+        "title": "Sprint 42",
+        "description": "",
+        "date_creation": 1798375086,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 3,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375086,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=3",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 22
+    },
+    "ms": 4.51,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 23,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "QA – مرحبا"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 4,
+      "id": 23
+    },
+    "ms": 11.5,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 24,
+      "method": "getTask",
+      "params": {
+        "task_id": 4
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 4,
+        "title": "QA – مرحبا",
+        "description": "",
+        "date_creation": 1798375086,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 4,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375086,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=4",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 24
+    },
+    "ms": 3.83,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 25,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375083,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375083,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 25
+    },
+    "ms": 3.56,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 26,
+      "method": "getColumns",
+      "params": {
+        "project_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Backlog",
+          "position": 1,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 2,
+          "title": "Ready",
+          "position": 2,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 3,
+          "title": "Work in progress",
+          "position": 3,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 4,
+          "title": "Done",
+          "position": 4,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        }
+      ],
+      "id": 26
+    },
+    "ms": 4.61,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 27,
+      "method": "moveTaskPosition",
+      "params": {
+        "project_id": 1,
+        "task_id": 1,
+        "column_id": 2,
+        "position": 1,
+        "swimlane_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 27
+    },
+    "ms": 14.12,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 28,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375086,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 28
+    },
+    "ms": 3.71,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 29,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 29
+    },
+    "ms": 15.38,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 30,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 0,
+        "date_completed": 1798375087,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375087,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 30
+    },
+    "ms": 3.51,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 31,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 0
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 2,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 0,
+          "date_completed": 1798375087,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375087,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 31
+    },
+    "ms": 4.76,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 32,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 2,
+          "title": "A",
+          "description": "",
+          "date_creation": 1798375085,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375085,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375085,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=2",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Sprint 42",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 2,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=3",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 4,
+          "title": "QA – مرحبا",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 3,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=4",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 32
+    },
+    "ms": 3.79,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 33,
+      "method": "openTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 33
+    },
+    "ms": 10.62,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 34,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": 0,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375087,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 34
+    },
+    "ms": 3.45,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 35,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 2,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": 0,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375087,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 2,
+          "title": "A",
+          "description": "",
+          "date_creation": 1798375085,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375085,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375085,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=2",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Sprint 42",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 2,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=3",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 4,
+          "title": "QA – مرحبا",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 3,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=4",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 35
+    },
+    "ms": 4.82,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 36,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 0
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [],
+      "id": 36
+    },
+    "ms": 4.53,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 37,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 37
+    },
+    "ms": 11.38,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 38,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Review",
+        "description": "",
+        "date_creation": 1798375083,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 0,
+        "date_completed": 1798375087,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375087,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375086,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 38
+    },
+    "ms": 3.55,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 39,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 0
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Review",
+          "description": "",
+          "date_creation": 1798375083,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 2,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 0,
+          "date_completed": 1798375087,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375087,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 39
+    },
+    "ms": 3.56,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 40,
+      "method": "getAllTasks",
+      "params": {
+        "project_id": 1,
+        "status_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 2,
+          "title": "A",
+          "description": "",
+          "date_creation": 1798375085,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 1,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375085,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375085,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=2",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Sprint 42",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 2,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=3",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        },
+        {
+          "id": 4,
+          "title": "QA – مرحبا",
+          "description": "",
+          "date_creation": 1798375086,
+          "color_id": "yellow",
+          "project_id": 1,
+          "column_id": 1,
+          "owner_id": 0,
+          "position": 3,
+          "is_active": 1,
+          "date_completed": null,
+          "score": 0,
+          "date_due": 0,
+          "category_id": 0,
+          "creator_id": 0,
+          "date_modification": 1798375086,
+          "reference": "",
+          "date_started": 0,
+          "time_spent": null,
+          "time_estimated": null,
+          "swimlane_id": 1,
+          "date_moved": 1798375086,
+          "recurrence_status": 0,
+          "recurrence_trigger": 0,
+          "recurrence_factor": 0,
+          "recurrence_timeframe": 0,
+          "recurrence_basedate": 0,
+          "recurrence_parent": null,
+          "recurrence_child": null,
+          "priority": 0,
+          "external_provider": null,
+          "external_uri": null,
+          "url": "http://localhost/?controller=TaskViewController&action=show&task_id=4",
+          "color": {
+            "name": "Yellow",
+            "background": "rgb(245, 247, 196)",
+            "border": "rgb(223, 227, 45)"
+          }
+        }
+      ],
+      "id": 40
+    },
+    "ms": 4.7,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 41,
+      "method": "openTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 41
+    },
+    "ms": 13.11,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 42,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 1,
+        "title": "Part 0",
+        "status": 0
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 42
+    },
+    "ms": 11.37,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 43,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Part 0",
+        "status": 0,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 1
+      },
+      "id": 43
+    },
+    "ms": 3.79,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 44,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 1,
+        "title": "Part 1",
+        "status": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 2,
+      "id": 44
+    },
+    "ms": 13.57,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 45,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 2
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 2,
+        "title": "Part 1",
+        "status": 1,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 2
+      },
+      "id": 45
+    },
+    "ms": 3.46,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 46,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 1,
+        "title": "Part 2",
+        "status": 2
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 3,
+      "id": 46
+    },
+    "ms": 13.95,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 47,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 3
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 3,
+        "title": "Part 2",
+        "status": 2,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 3
+      },
+      "id": 47
+    },
+    "ms": 4.49,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 48,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 48
+    },
+    "ms": 12.84,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 49,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Part 0",
+        "status": 2,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 1
+      },
+      "id": 49
+    },
+    "ms": 3.45,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 50,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 2
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 2,
+        "title": "Part 1",
+        "status": 2,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 2
+      },
+      "id": 50
+    },
+    "ms": 3.68,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 51,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 3
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 3,
+        "title": "Part 2",
+        "status": 2,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 3
+      },
+      "id": 51
+    },
+    "ms": 3.92,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 52,
+      "method": "getAllSubtasks",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Part 0",
+          "status": 2,
+          "time_estimated": 0,
+          "time_spent": 0,
+          "task_id": 1,
+          "user_id": 0,
+          "position": 1,
+          "username": null,
+          "name": null,
+          "timer_start_date": 0,
+          "status_name": "Done",
+          "is_timer_started": false
+        },
+        {
+          "id": 2,
+          "title": "Part 1",
+          "status": 2,
+          "time_estimated": 0,
+          "time_spent": 0,
+          "task_id": 1,
+          "user_id": 0,
+          "position": 2,
+          "username": null,
+          "name": null,
+          "timer_start_date": 0,
+          "status_name": "Done",
+          "is_timer_started": false
+        },
+        {
+          "id": 3,
+          "title": "Part 2",
+          "status": 2,
+          "time_estimated": 0,
+          "time_spent": 0,
+          "task_id": 1,
+          "user_id": 0,
+          "position": 3,
+          "username": null,
+          "name": null,
+          "timer_start_date": 0,
+          "status_name": "Done",
+          "is_timer_started": false
+        }
+      ],
+      "id": 52
+    },
+    "ms": 3.58,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 53,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "Hours"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 5,
+      "id": 53
+    },
+    "ms": 11.44,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 54,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 5,
+        "title": "Estimate 1"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 4,
+      "id": 54
+    },
+    "ms": 11.47,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 55,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 5,
+        "title": "Estimate 2"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 5,
+      "id": 55
+    },
+    "ms": 12.31,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 56,
+      "method": "updateSubtask",
+      "params": {
+        "id": 4,
+        "task_id": 5,
+        "time_estimated": 2,
+        "time_spent": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 56
+    },
+    "ms": 13.77,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 57,
+      "method": "updateSubtask",
+      "params": {
+        "id": 5,
+        "task_id": 5,
+        "time_estimated": 3,
+        "time_spent": 2
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 57
+    },
+    "ms": 10.38,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 58,
+      "method": "getTask",
+      "params": {
+        "task_id": 5
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 5,
+        "title": "Hours",
+        "description": "",
+        "date_creation": 1798375089,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 4,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375089,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": 3,
+        "time_estimated": 5,
+        "swimlane_id": 1,
+        "date_moved": 1798375089,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=5",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 58
+    },
+    "ms": 3.45,
+    "http": "HTTP/1.1 200 OK"
+  }
+]

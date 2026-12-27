@@ -1,0 +1,44 @@
+{
+  "id": "WB-07",
+  "time": "2026-12-27T17:37:30+05:00",
+  "steps": "Invoke real method with doubles {'kind': 'subtask', 'owner': 22, 'logged': True, 'old': 0, 'save': False}",
+  "expected": {
+    "result": false,
+    "writes": [
+      {
+        "id": 13,
+        "task_id": 19,
+        "status": 1
+      }
+    ],
+    "timers": [
+      [
+        13,
+        22,
+        1
+      ]
+    ],
+    "events": [],
+    "loginCalls": 0
+  },
+  "actual": {
+    "result": false,
+    "writes": [
+      {
+        "id": 13,
+        "status": 1,
+        "task_id": 19
+      }
+    ],
+    "events": [],
+    "timers": [
+      [
+        13,
+        22,
+        1
+      ]
+    ],
+    "loginCalls": 0
+  },
+  "status": "PASS"
+}

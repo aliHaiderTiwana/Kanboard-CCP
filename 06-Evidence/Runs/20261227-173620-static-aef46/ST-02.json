@@ -1,0 +1,8 @@
+{
+  "id": "ST-02",
+  "time": "2026-12-27T17:36:24+05:00",
+  "steps": "Parse app/Model/SubtaskStatusModel.php",
+  "expected": "Syntax accepted",
+  "actual": "No syntax errors detected in app/Model/SubtaskStatusModel.php\n",
+  "status": "PASS"
+}

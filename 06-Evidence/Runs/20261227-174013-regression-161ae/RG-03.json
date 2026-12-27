@@ -1,0 +1,18 @@
+{
+  "id": "RG-03",
+  "time": "2026-12-27T17:40:17+05:00",
+  "steps": "Reopen and verify original ID, title and project",
+  "expected": [
+    1,
+    "Preserve me",
+    1,
+    1
+  ],
+  "actual": [
+    1,
+    "Preserve me",
+    1,
+    1
+  ],
+  "status": "PASS"
+}

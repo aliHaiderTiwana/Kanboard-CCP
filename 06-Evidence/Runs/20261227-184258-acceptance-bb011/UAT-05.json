@@ -1,0 +1,8 @@
+{
+  "id": "UAT-05",
+  "time": "2026-12-27T20:08:58+05:00",
+  "steps": "Close Review, inspect board and reopen its details via closed tasks.",
+  "expected": "Card hidden. All three subtasks Done.",
+  "actual": "status:closed",
+  "status": "PASS"
+}

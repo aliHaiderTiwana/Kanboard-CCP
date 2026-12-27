@@ -1,0 +1,7 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.29 with Xdebug 3.5.3
+Configuration: /kit/coverage.xml
+
+
+Hard memory limit of 268435456 bytes exhausted (tried to allocate 2097152 bytes) in /tmp/kb/vendor/phpunit/php-code-coverage/src/Driver/XdebugDriver.php on line 98

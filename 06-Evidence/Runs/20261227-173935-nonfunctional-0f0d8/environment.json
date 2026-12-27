@@ -1,0 +1,12 @@
+{
+  "tag": "v1.2.60",
+  "commit": "07779a0cd9b6e087839e807f960b8a5a0b3a1866",
+  "image": "sha256:bb112d1b029d82c7dc6e37c232ad6733d9d51960c7d7a1fd68e008ae1d59248c",
+  "changes": "",
+  "php": "PHP 8.4.29 (cli) (built: Dec 19 2026 02:24:23) (NTS)\nCopyright (c) The PHP Group\nBuilt by https://github.com/docker-library/php\nZend Engine v4.4.29, Copyright (c) Zend Technologies\n    with Zend OPcache v8.4.29, Copyright (c), by Zend Technologies\n    with Xdebug v3.5.3, Copyright (c) 2002-2026, by Derick Rethans\n",
+  "phpunit": "PHPUnit 12.5.50 by Sebastian Bergmann and contributors.\n\n",
+  "extensions": "[PHP Modules]\nbcmath\nCore\nctype\ncurl\ndate\ndom\nfileinfo\nfilter\ngd\nhash\niconv\njson\nlibxml\nmbstring\nmysqlnd\nopenssl\npcre\nPDO\npdo_sqlite\nPhar\nposix\nrandom\nreadline\nReflection\nsession\nSimpleXML\nsodium\nSPL\nsqlite3\nstandard\ntokenizer\nxdebug\nxml\nxmlreader\nxmlwriter\nZend OPcache\nzip\nzlib\n\n[Zend Modules]\nXdebug\nZend OPcache\n\n",
+  "network": "none",
+  "db": "temporary SQLite",
+  "time": "2026-12-27T17:39:37+05:00"
+}

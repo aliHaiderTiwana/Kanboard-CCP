@@ -1,0 +1,7 @@
+digraph G {
+graph[bgcolor=white,ranksep=0.16,nodesep=0.27,pad=0.05]
+ node [shape=box,style="rounded,filled",fontname="Liberation Sans",fontsize=16,fillcolor="#f0f5fa",fontcolor="#102d46",color="#6f8da3",height=0.35,penwidth=1.25]
+ edge[fontname="Liberation Sans",fontsize=14,color="#214057",fontcolor="#163752",arrowsize=.7,penwidth=1.2]
+  A [label="A   Start"]; B [label="B   Task exists?",shape=diamond,fillcolor="#d8f2ea",color="#1b6f60"]; C [label="C   Return false"]; D [label="D   Save status and dates"]; E [label="E   Saved?",shape=diamond,fillcolor="#d8f2ea",color="#1b6f60"]; F [label="F   Queue event"]; G [label="G   Return result"]; H [label="H   Exit"];
+ A->B; B->C [label="C   no"]; B->D [label="D   yes"]; D->E; E->F [label="F   yes"]; E->G [label="G   no"]; F->G; C->H; G->H;
+}

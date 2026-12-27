@@ -1,0 +1,4 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:40:17+05:00,regression,RG-01,FR-11,Regression smoke,Move the task to another column,True,True,PASS,RG-01.json
+2026-12-27T17:40:17+05:00,regression,RG-02,FR-29,Regression smoke,Check child completion after a move and close,2,2,PASS,RG-02.json
+2026-12-27T17:40:17+05:00,regression,RG-03,FR-54,Regression smoke,"Reopen and verify original ID, title and project","[1, 'Preserve me', 1, 1]","[1, 'Preserve me', 1, 1]",PASS,RG-03.json

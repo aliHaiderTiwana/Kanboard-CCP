@@ -1,0 +1,8 @@
+{
+  "id": "UAT-06",
+  "time": "2026-12-27T20:11:45+05:00",
+  "steps": "Reopen Review, assign to yourself, add an unrelated task assigned to another user. Filter assignee:me.",
+  "expected": "Only your assigned tasks appear.",
+  "actual": "The assignee filter correctly displayed the Review task assigned to the logged-in user and excluded the Development task assigned to Abdullah.",
+  "status": "PASS"
+}

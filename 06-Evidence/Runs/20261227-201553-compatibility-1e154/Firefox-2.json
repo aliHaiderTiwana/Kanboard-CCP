@@ -1,0 +1,8 @@
+{
+  "id": "Firefox-2",
+  "time": "2026-12-27T20:20:25+05:00",
+  "steps": "Create a card named CCP-Firefox.",
+  "expected": "Card displayed.",
+  "actual": "The CCP-Firefox task was successfully created and displayed in the Backlog column.",
+  "status": "PASS"
+}

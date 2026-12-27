@@ -1,0 +1,11 @@
+﻿requirement,id,technique,status,evidence
+FR-09 NFR-03,VIEW-edit-1,Viewer UI permissions,PASS,VIEW-edit-1.json
+FR-09 NFR-03,VIEW-move-1,Viewer UI permissions,PASS,VIEW-move-1.json
+FR-09 NFR-03,VIEW-edit-2,Viewer UI permissions,PASS,VIEW-edit-2.json
+FR-09 NFR-03,VIEW-move-2,Viewer UI permissions,PASS,VIEW-move-2.json
+FR-09 NFR-03,VIEW-edit-3,Viewer UI permissions,PASS,VIEW-edit-3.json
+FR-09 NFR-03,VIEW-move-3,Viewer UI permissions,PASS,VIEW-move-3.json
+FR-09 NFR-03,VIEW-edit-4,Viewer UI permissions,PASS,VIEW-edit-4.json
+FR-09 NFR-03,VIEW-move-4,Viewer UI permissions,PASS,VIEW-move-4.json
+FR-09 NFR-03,VIEW-edit-5,Viewer UI permissions,PASS,VIEW-edit-5.json
+FR-09 NFR-03,VIEW-move-5,Viewer UI permissions,PASS,VIEW-move-5.json

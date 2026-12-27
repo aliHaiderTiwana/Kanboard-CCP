@@ -1,0 +1,18 @@
+{
+  "id": "BB-13",
+  "time": "2026-12-27T17:38:07+05:00",
+  "steps": "Set active status to 0 and check both lists",
+  "expected": [
+    true,
+    0,
+    true,
+    false
+  ],
+  "actual": [
+    true,
+    0,
+    true,
+    false
+  ],
+  "status": "PASS"
+}

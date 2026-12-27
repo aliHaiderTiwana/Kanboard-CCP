@@ -1,0 +1,5 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:45:13+05:00,nonfunctional,REL-1,NFR-02,Reliability,"Compare IDs, titles, state and assignee after restart 1 of the isolated container","[50, True]","[50, True]",PASS,REL-1.json
+2026-12-27T17:45:15+05:00,nonfunctional,REL-2,NFR-02,Reliability,"Compare IDs, titles, state and assignee after restart 2 of the isolated container","[50, True]","[50, True]",PASS,REL-2.json
+2026-12-27T17:45:18+05:00,nonfunctional,REL-3,NFR-02,Reliability,"Compare IDs, titles, state and assignee after restart 3 of the isolated container","[50, True]","[50, True]",PASS,REL-3.json
+2026-12-27T17:45:23+05:00,nonfunctional,PERF-01,Supplemental,Performance,"After 3 warm-ups, time 30 sequential loopback getTask calls. Nearest-rank p95.",Proposed p95 <= 500 ms,6.55 ms,PASS,PERF-01.json

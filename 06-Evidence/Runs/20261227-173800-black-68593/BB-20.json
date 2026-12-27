@@ -1,0 +1,16 @@
+{
+  "id": "BB-20",
+  "time": "2026-12-27T17:38:09+05:00",
+  "steps": "Compare subtask order after closing the parent",
+  "expected": [
+    1,
+    2,
+    3
+  ],
+  "actual": [
+    1,
+    2,
+    3
+  ],
+  "status": "PASS"
+}

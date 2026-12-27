@@ -1,0 +1,16 @@
+[Sun Dec 27 12:38:37 2026] PHP 8.4.29 Development Server (http://127.0.0.1:8088) started
+[Sun Dec 27 12:38:37 2026] 127.0.0.1:39354 Accepted
+[Sun Dec 27 12:38:37 2026] 127.0.0.1:39354 Closed without sending a request; it was probably just an unused speculative preconnection
+[Sun Dec 27 12:38:37 2026] 127.0.0.1:39354 Closing
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39370 Accepted
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39370 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39370 Closing
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39384 Accepted
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39384 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:38:38 2026] 127.0.0.1:39384 Closing
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39396 Accepted
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39396 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39396 Closing
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39412 Accepted
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39412 [200]: POST /jsonrpc.php
+[Sun Dec 27 12:38:39 2026] 127.0.0.1:39412 Closing

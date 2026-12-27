@@ -1,0 +1,2 @@
+﻿requirement,id,technique,status,evidence
+Environment,ENV-nonfunctional,Readiness,BLOCKED,ENV-nonfunctional.json

@@ -1,0 +1,8 @@
+{
+  "id": "Firefox-6",
+  "time": "2026-12-27T20:23:04+05:00",
+  "steps": "Sign out, then request the dashboard.",
+  "expected": "Login required.",
+  "actual": "The user successfully logged out and was required to authenticate again to access the dashboard.",
+  "status": "PASS"
+}

@@ -1,0 +1,3 @@
+PHPUnit HTML and Clover: class-level line coverage only.
+Use task-coverage.json and subtask-coverage.json for the selected method measures.
+COV results repeat earlier unit tests. Count those tests once.

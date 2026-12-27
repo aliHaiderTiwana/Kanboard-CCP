@@ -1,0 +1,15 @@
+{
+  "id": "ST-03",
+  "time": "2026-12-27T17:36:23+05:00",
+  "steps": "Locate decision and side effect markers in TaskStatusModel",
+  "expected": "Review markers present",
+  "actual": {
+    "searched": [
+      "taskFinderModel->exists",
+      "if ($result)",
+      "queueManager->push"
+    ],
+    "missing": []
+  },
+  "status": "PASS"
+}

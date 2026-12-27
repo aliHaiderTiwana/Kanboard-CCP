@@ -1,0 +1,10 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.29
+Configuration: /app/tests/units.sqlite.xml
+
+.....                                                               5 / 5 (100%)
+
+Time: 00:01.278, Memory: 22.00 MB
+
+[30;42mOK (5 tests, 72 assertions)[0m

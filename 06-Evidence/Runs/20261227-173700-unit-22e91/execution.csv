@@ -1,0 +1,9 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:37:04+05:00,unit,UT1-01,FR-28 FR-29,PHPUnit,KanboardTests\units\Model\TaskStatusModelTest testCloseBySwimlaneAndColumn,All assertions hold,21 assertions,PASS,UT1.xml
+2026-12-27T17:37:04+05:00,unit,UT1-02,FR-28 FR-29,PHPUnit,KanboardTests\units\Model\TaskStatusModelTest testStatus,All assertions hold,26 assertions,PASS,UT1.xml
+2026-12-27T17:37:04+05:00,unit,UT1-03,FR-28 FR-29,PHPUnit,KanboardTests\units\Model\TaskStatusModelTest testCloseStopsAutomaticSubtaskTimer,All assertions hold,7 assertions,PASS,UT1.xml
+2026-12-27T17:37:04+05:00,unit,UT1-04,FR-28 FR-29,PHPUnit,KanboardTests\units\Model\TaskStatusModelTest testCloseStopsOnlyManualTimersForThisTask,All assertions hold,10 assertions,PASS,UT1.xml
+2026-12-27T17:37:04+05:00,unit,UT1-05,FR-28 FR-29,PHPUnit,KanboardTests\units\Model\TaskStatusModelTest testThatAllSubtasksAreClosed,All assertions hold,8 assertions,PASS,UT1.xml
+2026-12-27T17:37:05+05:00,unit,UT2-01,FR-32,PHPUnit,KanboardTests\units\Model\SubtaskStatusModelTest testToggleStatusWithoutSession,All assertions hold,22 assertions,PASS,UT2.xml
+2026-12-27T17:37:05+05:00,unit,UT2-02,FR-32,PHPUnit,KanboardTests\units\Model\SubtaskStatusModelTest testToggleStatusWithSession,All assertions hold,22 assertions,PASS,UT2.xml
+2026-12-27T17:37:05+05:00,unit,UT2-03,FR-32,PHPUnit,KanboardTests\units\Model\SubtaskStatusModelTest testCloseAll,All assertions hold,8 assertions,PASS,UT2.xml

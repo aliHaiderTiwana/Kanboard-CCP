@@ -1,0 +1,30 @@
+{
+  "original_run": "20261227-173727-white-68349",
+  "original_report": "../20261227-173727-white-68349/index.html",
+  "source_rows": [
+    "MEASURE-subtask",
+    "MEASURE-task",
+    "WB-01",
+    "WB-02",
+    "WB-03",
+    "WB-04",
+    "WB-05",
+    "WB-06",
+    "WB-07"
+  ],
+  "original_runner_incidents": [
+    {
+      "time": "2026-12-27T17:37:33+05:00",
+      "phase": "white",
+      "id": "ENV-white",
+      "requirement": "Environment",
+      "technique": "Readiness",
+      "procedure": "Resolve prerequisite and repeat phase",
+      "expected": "Runnable",
+      "actual": "no element found: line 1, column 0",
+      "status": "BLOCKED",
+      "evidence": "ENV-white.json"
+    }
+  ],
+  "scope": "Only the PHPUnit class line report is retried. Structural measurements retain the original run time. Do not add repeated tests to totals."
+}

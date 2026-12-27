@@ -1,0 +1,44 @@
+{
+  "id": "WB-03",
+  "time": "2026-12-27T17:37:29+05:00",
+  "steps": "Invoke real method with doubles {'kind': 'task', 'exists': True, 'save': True}",
+  "expected": {
+    "result": true,
+    "writes": [
+      {
+        "is_active": 0,
+        "date_completed": 1700000000
+      }
+    ],
+    "timers": [],
+    "events": [
+      [
+        19,
+        [
+          "task.close"
+        ]
+      ]
+    ],
+    "loginCalls": 0
+  },
+  "actual": {
+    "result": true,
+    "writes": [
+      {
+        "is_active": 0,
+        "date_completed": 1700000000
+      }
+    ],
+    "events": [
+      [
+        19,
+        [
+          "task.close"
+        ]
+      ]
+    ],
+    "timers": [],
+    "loginCalls": 0
+  },
+  "status": "PASS"
+}

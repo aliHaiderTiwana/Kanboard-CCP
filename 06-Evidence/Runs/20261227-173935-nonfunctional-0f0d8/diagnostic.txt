@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/run.py", line 21, in one
+    (upstream if name=='upstream' else AUTO[name])(r,lab)
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/workflows.py", line 158, in nonfunctional
+    sample=[task(l,p,'Sample %02d'%i,owner_id=1) for i in range(1,51)]
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/workflows.py", line 158, in <listcomp>
+    sample=[task(l,p,'Sample %02d'%i,owner_id=1) for i in range(1,51)]
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/workflows.py", line 14, in task
+    return ident(l.rpc('createTask',project_id=p,title=name,**kw))
+  File "/home/user-kali/sem7/St-lab/st-project/Kanboard-CCP/05-Testing-Scripts/KanboardKit/workflows.py", line 9, in ident
+    if type(x) not in (int,str) or not str(x).isdigit() or int(x)<=0:raise RuntimeError('Expected positive fixture ID, received '+repr(x))
+RuntimeError: Expected positive fixture ID, received False

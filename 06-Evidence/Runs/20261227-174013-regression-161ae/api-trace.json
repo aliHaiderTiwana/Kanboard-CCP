@@ -1,0 +1,358 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "createProject",
+      "params": {
+        "name": "Regression"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 1
+    },
+    "ms": 438.33,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "Preserve me"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 2
+    },
+    "ms": 119.13,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "createSubtask",
+      "params": {
+        "task_id": 1,
+        "title": "Part"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 3
+    },
+    "ms": 20.25,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Preserve me",
+        "description": "",
+        "date_creation": 1798375216,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375216,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": 0,
+        "time_estimated": 0,
+        "swimlane_id": 1,
+        "date_moved": 1798375216,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 4
+    },
+    "ms": 4.98,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "getColumns",
+      "params": {
+        "project_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "id": 1,
+          "title": "Backlog",
+          "position": 1,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 2,
+          "title": "Ready",
+          "position": 2,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 3,
+          "title": "Work in progress",
+          "position": 3,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        },
+        {
+          "id": 4,
+          "title": "Done",
+          "position": 4,
+          "project_id": 1,
+          "task_limit": 0,
+          "description": "",
+          "hide_in_dashboard": 0
+        }
+      ],
+      "id": 5
+    },
+    "ms": 3.71,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "moveTaskPosition",
+      "params": {
+        "project_id": 1,
+        "task_id": 1,
+        "column_id": 2,
+        "position": 1,
+        "swimlane_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 6
+    },
+    "ms": 12.03,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Preserve me",
+        "description": "",
+        "date_creation": 1798375216,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": null,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375216,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": 0,
+        "time_estimated": 0,
+        "swimlane_id": 1,
+        "date_moved": 1798375216,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 7
+    },
+    "ms": 3.45,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 8
+    },
+    "ms": 14.07,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "method": "getSubtask",
+      "params": {
+        "subtask_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Part",
+        "status": 2,
+        "time_estimated": 0,
+        "time_spent": 0,
+        "task_id": 1,
+        "user_id": 0,
+        "position": 1
+      },
+      "id": 9
+    },
+    "ms": 4.56,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "openTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 10
+    },
+    "ms": 14.31,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 11,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Preserve me",
+        "description": "",
+        "date_creation": 1798375216,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 2,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 1,
+        "date_completed": 0,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375217,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": 0,
+        "time_estimated": 0,
+        "swimlane_id": 1,
+        "date_moved": 1798375216,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 11
+    },
+    "ms": 4.05,
+    "http": "HTTP/1.1 200 OK"
+  }
+]

@@ -1,0 +1,11 @@
+<phpunit bootstrap="/tmp/kb/vendor/autoload.php" colors="false">
+  <testsuites><testsuite name="CCP status suite">
+    <file>/tmp/kb/tests/units/Model/TaskStatusModelTest.php</file>
+    <file>/tmp/kb/tests/units/Model/SubtaskStatusModelTest.php</file>
+  </testsuite></testsuites>
+  <source><include>
+    <file>/tmp/kb/app/Model/TaskStatusModel.php</file>
+    <file>/tmp/kb/app/Model/SubtaskStatusModel.php</file>
+  </include></source>
+  <php><const name="DB_DRIVER" value="sqlite"/></php>
+</phpunit>

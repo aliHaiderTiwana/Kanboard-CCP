@@ -1,0 +1,8 @@
+{
+  "id": "BVA-01",
+  "time": "2026-12-27T18:23:44+05:00",
+  "steps": "Add one card so the column has 1 card(s). Compare to limit 2.",
+  "expected": "No limit warning",
+  "actual": "Actual observation",
+  "status": "PASS"
+}

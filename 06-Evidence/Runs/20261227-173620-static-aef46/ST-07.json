@@ -1,0 +1,10 @@
+{
+  "id": "ST-07",
+  "time": "2026-12-27T17:36:24+05:00",
+  "steps": "Locate SQLite schema files",
+  "expected": "At least one file",
+  "actual": [
+    "app/Schema/Sqlite.php"
+  ],
+  "status": "PASS"
+}

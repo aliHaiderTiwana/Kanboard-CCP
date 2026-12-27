@@ -1,0 +1,9 @@
+﻿requirement,id,technique,status,evidence
+Code,ST-01,PHP lint,PASS,ST-01.json
+Code,ST-03,Source checklist,PASS,ST-03.json
+Code,ST-02,PHP lint,PASS,ST-02.json
+Code,ST-04,Source checklist,PASS,ST-04.json
+Environment,ST-05,Configuration review,PASS,ST-05.json
+Environment,ST-06,Configuration review,PASS,ST-06.json
+FR-56,ST-07,Schema inventory,PASS,ST-07.json
+FR-53,ST-08,SRS checklist,REVIEW,review.md

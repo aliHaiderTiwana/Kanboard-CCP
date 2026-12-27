@@ -1,0 +1,11 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T17:36:23+05:00,static,ST-01,Code,PHP lint,Parse app/Model/TaskStatusModel.php,Syntax accepted,"No syntax errors detected in app/Model/TaskStatusModel.php
+",PASS,ST-01.json
+2026-12-27T17:36:23+05:00,static,ST-03,Code,Source checklist,Locate decision and side effect markers in TaskStatusModel,Review markers present,"{'searched': ['taskFinderModel->exists', 'if ($result)', 'queueManager->push'], 'missing': []}",PASS,ST-03.json
+2026-12-27T17:36:24+05:00,static,ST-02,Code,PHP lint,Parse app/Model/SubtaskStatusModel.php,Syntax accepted,"No syntax errors detected in app/Model/SubtaskStatusModel.php
+",PASS,ST-02.json
+2026-12-27T17:36:24+05:00,static,ST-04,Code,Source checklist,Locate decision and side effect markers in SubtaskStatusModel,Review markers present,"{'searched': ['% 3', 'userSession->isLogged', 'toggleTimer(', '? $status : false'], 'missing': []}",PASS,ST-04.json
+2026-12-27T17:36:24+05:00,static,ST-05,Environment,Configuration review,Verify SQLite suite bootstrap and test directory for units,"['../vendor/autoload.php', 'units']","['../vendor/autoload.php', 'units']",PASS,ST-05.json
+2026-12-27T17:36:24+05:00,static,ST-06,Environment,Configuration review,Verify SQLite suite bootstrap and test directory for integration,"['../vendor/autoload.php', 'integration']","['../vendor/autoload.php', 'integration']",PASS,ST-06.json
+2026-12-27T17:36:24+05:00,static,ST-07,FR-56,Schema inventory,Locate SQLite schema files,At least one file,['app/Schema/Sqlite.php'],PASS,ST-07.json
+2026-12-27T17:36:24+05:00,static,ST-08,FR-53,SRS checklist,Review whether the failed-save fixture is reproducible from the SRS alone,Named fixture that reaches a failed save,FR-53 describes the outcome but specifies no reproducible failing fixture. Confirm with team.,REVIEW,review.md

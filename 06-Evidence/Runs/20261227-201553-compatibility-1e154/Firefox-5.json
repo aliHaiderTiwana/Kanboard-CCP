@@ -1,0 +1,8 @@
+{
+  "id": "Firefox-5",
+  "time": "2026-12-27T20:22:32+05:00",
+  "steps": "Close it and clear filters.",
+  "expected": "Card absent on active board.",
+  "actual": "The task was successfully closed and removed from the active board.",
+  "status": "PASS"
+}

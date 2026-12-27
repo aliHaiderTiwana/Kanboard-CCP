@@ -1,0 +1,90 @@
+   1  <?php
+   2  
+   3  namespace Kanboard\Model;
+   4  
+   5  use Kanboard\Core\Base;
+   6  
+   7  /**
+   8   * Class SubtaskStatusModel
+   9   *
+  10   * @package Kanboard\Model
+  11   * @author  Frederic Guillot
+  12   */
+  13  class SubtaskStatusModel extends Base
+  14  {
+  15      /**
+  16       * Get the subtask in progress for this user
+  17       *
+  18       * @access public
+  19       * @param  integer   $user_id
+  20       * @return array
+  21       */
+  22      public function getSubtaskInProgress($user_id)
+  23      {
+  24          return $this->db->table(SubtaskModel::TABLE)
+  25              ->eq('status', SubtaskModel::STATUS_INPROGRESS)
+  26              ->eq('user_id', $user_id)
+  27              ->findOne();
+  28      }
+  29  
+  30      /**
+  31       * Return true if the user have a subtask in progress
+  32       *
+  33       * @access public
+  34       * @param  integer   $user_id
+  35       * @return boolean
+  36       */
+  37      public function hasSubtaskInProgress($user_id)
+  38      {
+  39          return $this->configModel->get('subtask_restriction') == 1 &&
+  40              $this->db->table(SubtaskModel::TABLE)
+  41                  ->eq('status', SubtaskModel::STATUS_INPROGRESS)
+  42                  ->eq('user_id', $user_id)
+  43                  ->exists();
+  44      }
+  45  
+  46      /**
+  47       * Change the status of subtask
+  48       *
+  49       * @access public
+  50       * @param  integer  $subtask_id
+  51       * @return boolean|integer
+  52       */
+  53      public function toggleStatus($subtask_id)
+  54      {
+  55          $subtask = $this->subtaskModel->getById($subtask_id);
+  56          $status = ($subtask['status'] + 1) % 3;
+  57  
+  58          $values = [
+  59              'id' => $subtask['id'],
+  60              'status' => $status,
+  61              'task_id' => $subtask['task_id'],
+  62          ];
+  63  
+  64          if (empty($subtask['user_id']) && $this->userSession->isLogged()) {
+  65              $values['user_id'] = $this->userSession->getId();
+  66              $subtask['user_id'] = $values['user_id'];
+  67          }
+  68  
+  69          $this->subtaskTimeTrackingModel->toggleTimer($subtask_id, $subtask['user_id'], $status);
+  70  
+  71          return $this->subtaskModel->update($values) ? $status : false;
+  72      }
+  73  
+  74      /**
+  75       * Close all subtasks of a task
+  76       *
+  77       * @access public
+  78       * @param  integer  $task_id
+  79       * @return boolean
+  80       */
+  81      public function closeAll($task_id)
+  82      {
+  83          $this->subtaskTimeTrackingModel->stopTimersForTask($task_id);
+  84  
+  85          return $this->db
+  86              ->table(SubtaskModel::TABLE)
+  87              ->eq('task_id', $task_id)
+  88              ->update(['status' => SubtaskModel::STATUS_DONE]);
+  89      }
+  90  }

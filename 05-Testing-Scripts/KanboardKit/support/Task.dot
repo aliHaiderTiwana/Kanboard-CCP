@@ -1,0 +1,6 @@
+digraph G {
+ node [shape=box, style="rounded,filled", fillcolor="#e7f4f3",fontname="Helvetica"];
+ label="TaskStatusModel.changeStatus   |   8 nodes, 9 edges, V(G) = 3";
+ A [label="Start"]; B [label="Task exists?",shape=diamond]; C [label="Return false"]; D [label="Save status and dates"]; E [label="Saved?",shape=diamond]; F [label="Queue event"]; G [label="Return result"]; H [label="Exit"];
+ A->B; B->C [label="no"]; B->D [label="yes"]; D->E; E->F [label="yes"]; E->G [label="no"]; F->G; C->H; G->H;
+}

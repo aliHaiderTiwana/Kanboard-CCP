@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="KanboardTests\units\Model\TaskStatusModelTest" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" tests="5" assertions="72" errors="0" failures="0" skipped="0" time="1.254378">
+    <testcase name="testCloseBySwimlaneAndColumn" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" line="17" class="KanboardTests\units\Model\TaskStatusModelTest" classname="KanboardTests.units.Model.TaskStatusModelTest" assertions="21" time="1.208168"/>
+    <testcase name="testStatus" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" line="59" class="KanboardTests\units\Model\TaskStatusModelTest" classname="KanboardTests.units.Model.TaskStatusModelTest" assertions="26" time="0.009632"/>
+    <testcase name="testCloseStopsAutomaticSubtaskTimer" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" line="122" class="KanboardTests\units\Model\TaskStatusModelTest" classname="KanboardTests.units.Model.TaskStatusModelTest" assertions="7" time="0.014807"/>
+    <testcase name="testCloseStopsOnlyManualTimersForThisTask" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" line="142" class="KanboardTests\units\Model\TaskStatusModelTest" classname="KanboardTests.units.Model.TaskStatusModelTest" assertions="10" time="0.014256"/>
+    <testcase name="testThatAllSubtasksAreClosed" file="/tmp/kb/tests/units/Model/TaskStatusModelTest.php" line="169" class="KanboardTests\units\Model\TaskStatusModelTest" classname="KanboardTests.units.Model.TaskStatusModelTest" assertions="8" time="0.007516"/>
+  </testsuite>
+</testsuites>

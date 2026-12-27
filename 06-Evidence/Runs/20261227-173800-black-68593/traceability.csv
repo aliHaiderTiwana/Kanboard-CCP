@@ -1,0 +1,22 @@
+﻿requirement,id,technique,status,evidence
+FR-51,BB-01,Decision table,PASS,BB-01.json
+FR-51,BB-02,Decision table,PASS,BB-02.json
+FR-51,BB-03,Decision table,PASS,BB-03.json
+FR-51,BB-04,Decision table,PASS,BB-04.json
+FR-52,BB-05,Valid equivalence class,PASS,BB-05.json
+FR-54,BB-06,Valid equivalence class,PASS,BB-06.json
+FR-55,BB-07,Invalid equivalence class,PASS,BB-07.json
+FR-51,BB-08,Proposed negative check,PASS,BB-08.json
+FR-54,BB-09,Equivalence partitioning,PASS,BB-09.json
+FR-54,BB-10,Equivalence partitioning,PASS,BB-10.json
+FR-54,BB-11,Equivalence partitioning,PASS,BB-11.json
+FR-11,BB-12,State transition,PASS,BB-12.json
+FR-28,BB-13,State transition,PASS,BB-13.json
+FR-28,BB-14,State transition,PASS,BB-14.json
+FR-28,BB-15,State transition,PASS,BB-15.json
+FR-32,BB-16,State partition,PASS,BB-16.json
+FR-32,BB-17,State partition,PASS,BB-17.json
+FR-32,BB-18,State partition,PASS,BB-18.json
+FR-29,BB-19,State transition,PASS,BB-19.json
+FR-33,BB-20,Sequence,PASS,BB-20.json
+FR-38,BB-21,Data round-trip,PASS,BB-21.json

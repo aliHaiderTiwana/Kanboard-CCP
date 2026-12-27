@@ -1,0 +1,14 @@
+{
+  "id": "ST-06",
+  "time": "2026-12-27T17:36:24+05:00",
+  "steps": "Verify SQLite suite bootstrap and test directory for integration",
+  "expected": [
+    "../vendor/autoload.php",
+    "integration"
+  ],
+  "actual": [
+    "../vendor/autoload.php",
+    "integration"
+  ],
+  "status": "PASS"
+}

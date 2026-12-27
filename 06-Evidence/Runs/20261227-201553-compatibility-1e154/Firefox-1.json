@@ -1,0 +1,8 @@
+{
+  "id": "Firefox-1",
+  "time": "2026-12-27T20:18:08+05:00",
+  "steps": "Sign in with a valid test user.",
+  "expected": "Dashboard opens.",
+  "actual": "The user successfully logged in using Firefox, and the dashboard was displayed correctly.",
+  "status": "PASS"
+}

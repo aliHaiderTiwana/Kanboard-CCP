@@ -1,0 +1,9 @@
+﻿requirement,id,technique,status,evidence
+FR-28 FR-29,UT1-01,PHPUnit,PASS,UT1.xml
+FR-28 FR-29,UT1-02,PHPUnit,PASS,UT1.xml
+FR-28 FR-29,UT1-03,PHPUnit,PASS,UT1.xml
+FR-28 FR-29,UT1-04,PHPUnit,PASS,UT1.xml
+FR-28 FR-29,UT1-05,PHPUnit,PASS,UT1.xml
+FR-32,UT2-01,PHPUnit,PASS,UT2.xml
+FR-32,UT2-02,PHPUnit,PASS,UT2.xml
+FR-32,UT2-03,PHPUnit,PASS,UT2.xml

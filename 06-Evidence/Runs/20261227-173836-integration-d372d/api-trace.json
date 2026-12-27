@@ -1,0 +1,110 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "createProject",
+      "params": {
+        "name": "Integration"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 1
+    },
+    "ms": 438.02,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "Write through API"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 2
+    },
+    "ms": 39.75,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 3
+    },
+    "ms": 49.46,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "getTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "id": 1,
+        "title": "Write through API",
+        "description": "",
+        "date_creation": 1798375118,
+        "color_id": "yellow",
+        "project_id": 1,
+        "column_id": 1,
+        "owner_id": 0,
+        "position": 1,
+        "is_active": 0,
+        "date_completed": 1798375119,
+        "score": 0,
+        "date_due": 0,
+        "category_id": 0,
+        "creator_id": 0,
+        "date_modification": 1798375119,
+        "reference": "",
+        "date_started": 0,
+        "time_spent": null,
+        "time_estimated": null,
+        "swimlane_id": 1,
+        "date_moved": 1798375118,
+        "recurrence_status": 0,
+        "recurrence_trigger": 0,
+        "recurrence_factor": 0,
+        "recurrence_timeframe": 0,
+        "recurrence_basedate": 0,
+        "recurrence_parent": null,
+        "recurrence_child": null,
+        "priority": 0,
+        "external_provider": null,
+        "external_uri": null,
+        "url": "http://localhost/?controller=TaskViewController&action=show&task_id=1",
+        "color": {
+          "name": "Yellow",
+          "background": "rgb(245, 247, 196)",
+          "border": "rgb(223, 227, 45)"
+        }
+      },
+      "id": 4
+    },
+    "ms": 4.6,
+    "http": "HTTP/1.1 200 OK"
+  }
+]

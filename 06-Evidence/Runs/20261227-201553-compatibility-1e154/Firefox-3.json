@@ -1,0 +1,8 @@
+{
+  "id": "Firefox-3",
+  "time": "2026-12-27T20:20:49+05:00",
+  "steps": "Drag it to another column and reload.",
+  "expected": "New position retained.",
+  "actual": "Observation missing",
+  "status": "REVIEW"
+}

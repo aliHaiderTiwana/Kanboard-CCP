@@ -1,0 +1,16 @@
+{
+  "id": "ST-04",
+  "time": "2026-12-27T17:36:24+05:00",
+  "steps": "Locate decision and side effect markers in SubtaskStatusModel",
+  "expected": "Review markers present",
+  "actual": {
+    "searched": [
+      "% 3",
+      "userSession->isLogged",
+      "toggleTimer(",
+      "? $status : false"
+    ],
+    "missing": []
+  },
+  "status": "PASS"
+}

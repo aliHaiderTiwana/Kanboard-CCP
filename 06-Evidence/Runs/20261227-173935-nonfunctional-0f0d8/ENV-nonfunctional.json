@@ -1,0 +1,8 @@
+{
+  "id": "ENV-nonfunctional",
+  "time": "2026-12-27T17:39:38+05:00",
+  "steps": "Resolve prerequisite and repeat phase",
+  "expected": "Runnable",
+  "actual": "Expected positive fixture ID, received False",
+  "status": "BLOCKED"
+}

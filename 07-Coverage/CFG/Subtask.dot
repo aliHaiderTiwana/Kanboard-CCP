@@ -1,0 +1,7 @@
+digraph G {
+graph[bgcolor=white,ranksep=0.16,nodesep=0.27,pad=0.05]
+ node [shape=box,style="rounded,filled",fontname="Liberation Sans",fontsize=16,fillcolor="#f0f5fa",fontcolor="#102d46",color="#6f8da3",height=0.35,penwidth=1.25]
+ edge[fontname="Liberation Sans",fontsize=14,color="#214057",fontcolor="#163752",arrowsize=.7,penwidth=1.2]
+  A [label="A   Start"]; B [label="B   Read subtask"]; C [label="C   Next status and fields"]; D [label="D   Unassigned?",shape=diamond,fillcolor="#d8f2ea",color="#1b6f60"]; E [label="E   Logged in?",shape=diamond,fillcolor="#d8f2ea",color="#1b6f60"]; F [label="F   Assign user"]; G [label="G   Toggle timer"]; H [label="H   Saved?",shape=diamond,fillcolor="#d8f2ea",color="#1b6f60"]; I [label="I   Return status"]; J [label="J   Return false"]; K [label="K   Exit"];
+ A->B->C->D; D->E [label="E   yes"]; D->G [label="G   no"]; E->F [label="F   yes"]; E->G [label="G   no"]; F->G; G->H; H->I [label="I   yes"]; H->J [label="J   no"]; I->K; J->K;
+}

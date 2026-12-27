@@ -1,0 +1,45 @@
+{
+  "totals": {
+    "executable_lines": "12/12 (100.0%)",
+    "xdebug_branch_blocks": "5/5 (100.0%)",
+    "runtime_paths": "3/3 (100.0%)"
+  },
+  "lines": {
+    "107": true,
+    "108": true,
+    "111": true,
+    "112": true,
+    "113": true,
+    "114": true,
+    "115": true,
+    "116": true,
+    "117": true,
+    "120": true,
+    "121": true,
+    "124": true
+  },
+  "branches": {
+    "0": true,
+    "11": true,
+    "13": true,
+    "34": true,
+    "45": true
+  },
+  "paths": {
+    "[0, 11]": true,
+    "[0, 13, 34, 45]": true,
+    "[0, 13, 45]": true
+  },
+  "source_mapping": {
+    "status": "mapped",
+    "statement_group_hits": {
+      "107-107": true,
+      "108-108": true,
+      "111-118": true,
+      "120-120": true,
+      "121-121": true,
+      "124-124": true
+    },
+    "source_statement_coverage_percent": 100.0
+  }
+}

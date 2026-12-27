@@ -1,0 +1,4 @@
+﻿requirement,id,technique,status,evidence
+FR-56,IT-01,API to SQLite,PASS,IT-01.json
+FR-56,IT-02,Data integrity,PASS,IT-02.json
+FR-28 FR-56,IT-03,Status persistence,PASS,IT-03.json

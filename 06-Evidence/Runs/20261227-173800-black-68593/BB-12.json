@@ -1,0 +1,8 @@
+{
+  "id": "BB-12",
+  "time": "2026-12-27T17:38:06+05:00",
+  "steps": "Move Review to another column and read it back",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+}

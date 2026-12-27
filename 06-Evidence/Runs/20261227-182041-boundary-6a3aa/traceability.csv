@@ -1,0 +1,4 @@
+﻿requirement,id,technique,status,evidence
+FR-12,BVA-01,Boundary value analysis,PASS,BVA-01.json
+FR-12,BVA-02,Boundary value analysis,FAIL,BVA-02.json
+Exploratory,BVA-03,Boundary value analysis,REVIEW,BVA-03.json

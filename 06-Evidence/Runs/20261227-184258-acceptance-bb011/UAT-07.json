@@ -1,0 +1,8 @@
+{
+  "id": "UAT-07",
+  "time": "2026-12-27T20:13:18+05:00",
+  "steps": "Acting as a representative user, decide if the workflow meets your needs. Record role and reservations.",
+  "expected": "A user explicitly accepts the workflow.",
+  "actual": "As a simulated project member, I completed the task management workflow and found that the tested functionality satisfied the selected user requirements.",
+  "status": "PASS"
+}

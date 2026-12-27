@@ -1,0 +1,71 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "createProject",
+      "params": {
+        "name": "System project"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 1
+    },
+    "ms": 425.8,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "createTask",
+      "params": {
+        "project_id": 1,
+        "title": "CCP-Board-Review-401"
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": 1,
+      "id": 2
+    },
+    "ms": 24.59,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "closeTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 3
+    },
+    "ms": 13.65,
+    "http": "HTTP/1.1 200 OK"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "openTask",
+      "params": {
+        "task_id": 1
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": true,
+      "id": 4
+    },
+    "ms": 12.67,
+    "http": "HTTP/1.1 200 OK"
+  }
+]

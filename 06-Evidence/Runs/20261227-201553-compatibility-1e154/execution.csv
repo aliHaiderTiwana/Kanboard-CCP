@@ -1,0 +1,7 @@
+﻿time,phase,id,requirement,technique,procedure,expected,actual,status,evidence
+2026-12-27T20:18:08+05:00,compatibility,Firefox-1,NFR-05 FR-01,Firefox Mozilla Firefox 158.0,Sign in with a valid test user.,Dashboard opens.,"The user successfully logged in using Firefox, and the dashboard was displayed correctly.",PASS,Firefox-1.json
+2026-12-27T20:20:25+05:00,compatibility,Firefox-2,NFR-05 FR-17,Firefox Mozilla Firefox 158.0,Create a card named CCP-Firefox.,Card displayed.,The CCP-Firefox task was successfully created and displayed in the Backlog column.,PASS,Firefox-2.json
+2026-12-27T20:20:49+05:00,compatibility,Firefox-3,NFR-05 FR-11,Firefox Mozilla Firefox 158.0,Drag it to another column and reload.,New position retained.,Observation missing,REVIEW,Firefox-3.json
+2026-12-27T20:21:53+05:00,compatibility,Firefox-4,NFR-05 Search,Firefox Mozilla Firefox 158.0,Search for CCP-Firefox.,Correct card found.,The search functionality correctly returned the CCP-Firefox task.,PASS,Firefox-4.json
+2026-12-27T20:22:32+05:00,compatibility,Firefox-5,NFR-05 FR-28,Firefox Mozilla Firefox 158.0,Close it and clear filters.,Card absent on active board.,The task was successfully closed and removed from the active board.,PASS,Firefox-5.json
+2026-12-27T20:23:04+05:00,compatibility,Firefox-6,NFR-05 Session,Firefox Mozilla Firefox 158.0,"Sign out, then request the dashboard.",Login required.,The user successfully logged out and was required to authenticate again to access the dashboard.,PASS,Firefox-6.json

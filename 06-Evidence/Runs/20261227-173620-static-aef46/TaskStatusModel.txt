@@ -1,0 +1,143 @@
+   1  <?php
+   2  
+   3  namespace Kanboard\Model;
+   4  
+   5  use Kanboard\Core\Base;
+   6  
+   7  /**
+   8   * Task Status
+   9   *
+  10   * @package  Kanboard\Model
+  11   * @author   Frederic Guillot
+  12   */
+  13  class TaskStatusModel extends Base
+  14  {
+  15      /**
+  16       * Return true if the task is closed
+  17       *
+  18       * @access public
+  19       * @param  integer    $task_id     Task id
+  20       * @return boolean
+  21       */
+  22      public function isClosed($task_id)
+  23      {
+  24          return $this->checkStatus($task_id, TaskModel::STATUS_CLOSED);
+  25      }
+  26  
+  27      /**
+  28       * Return true if the task is open
+  29       *
+  30       * @access public
+  31       * @param  integer    $task_id     Task id
+  32       * @return boolean
+  33       */
+  34      public function isOpen($task_id)
+  35      {
+  36          return $this->checkStatus($task_id, TaskModel::STATUS_OPEN);
+  37      }
+  38  
+  39      /**
+  40       * Mark a task closed
+  41       *
+  42       * @access public
+  43       * @param  integer   $task_id   Task id
+  44       * @return boolean
+  45       */
+  46      public function close($task_id)
+  47      {
+  48          $this->subtaskStatusModel->closeAll($task_id);
+  49          return $this->changeStatus($task_id, TaskModel::STATUS_CLOSED, time(), TaskModel::EVENT_CLOSE);
+  50      }
+  51  
+  52      /**
+  53       * Mark a task open
+  54       *
+  55       * @access public
+  56       * @param  integer   $task_id   Task id
+  57       * @return boolean
+  58       */
+  59      public function open($task_id)
+  60      {
+  61          return $this->changeStatus($task_id, TaskModel::STATUS_OPEN, 0, TaskModel::EVENT_OPEN);
+  62      }
+  63  
+  64      /**
+  65       * Close multiple tasks
+  66       *
+  67       * @access public
+  68       */
+  69      public function closeMultipleTasks(array $task_ids)
+  70      {
+  71          foreach ($task_ids as $task_id) {
+  72              $this->close($task_id);
+  73          }
+  74      }
+  75  
+  76      /**
+  77       * Close all tasks within a column/swimlane
+  78       *
+  79       * @access public
+  80       * @param  integer $swimlane_id
+  81       * @param  integer $column_id
+  82       */
+  83      public function closeTasksBySwimlaneAndColumn($swimlane_id, $column_id)
+  84      {
+  85          $task_ids = $this->db
+  86              ->table(TaskModel::TABLE)
+  87              ->eq('swimlane_id', $swimlane_id)
+  88              ->eq('column_id', $column_id)
+  89              ->eq(TaskModel::TABLE.'.is_active', TaskModel::STATUS_OPEN)
+  90              ->findAllByColumn('id');
+  91  
+  92          $this->closeMultipleTasks($task_ids);
+  93      }
+  94  
+  95      /**
+  96       * Common method to change the status of task
+  97       *
+  98       * @access private
+  99       * @param  integer   $task_id             Task id
+ 100       * @param  integer   $status              Task status
+ 101       * @param  integer   $date_completed      Timestamp
+ 102       * @param  string    $event_name          Event name
+ 103       * @return boolean
+ 104       */
+ 105      private function changeStatus($task_id, $status, $date_completed, $event_name)
+ 106      {
+ 107          if (! $this->taskFinderModel->exists($task_id)) {
+ 108              return false;
+ 109          }
+ 110  
+ 111          $result = $this->db
+ 112                          ->table(TaskModel::TABLE)
+ 113                          ->eq('id', $task_id)
+ 114                          ->update([
+ 115                              'is_active' => $status,
+ 116                              'date_completed' => $date_completed,
+ 117                              'date_modification' => time(),
+ 118                          ]);
+ 119  
+ 120          if ($result) {
+ 121              $this->queueManager->push($this->taskEventJob->withParams($task_id, [$event_name]));
+ 122          }
+ 123  
+ 124          return $result;
+ 125      }
+ 126  
+ 127      /**
+ 128       * Check the status of a task
+ 129       *
+ 130       * @access private
+ 131       * @param  integer   $task_id   Task id
+ 132       * @param  integer   $status    Task status
+ 133       * @return boolean
+ 134       */
+ 135      private function checkStatus($task_id, $status)
+ 136      {
+ 137          return $this->db
+ 138                      ->table(TaskModel::TABLE)
+ 139                      ->eq('id', $task_id)
+ 140                      ->eq('is_active', $status)
+ 141                      ->exists();
+ 142      }
+ 143  }

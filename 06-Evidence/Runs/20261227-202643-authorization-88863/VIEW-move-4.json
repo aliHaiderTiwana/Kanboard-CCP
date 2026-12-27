@@ -1,0 +1,8 @@
+{
+  "id": "VIEW-move-4",
+  "time": "2026-12-27T20:32:44+05:00",
+  "steps": "As project viewer try to move card 4 with normal controls. Reload as manager.",
+  "expected": "No saved change. Note whether the control was missing or the action was rejected.",
+  "actual": "The Project Viewer was unable to move the task between columns. The administrator confirmed that the task remained in its original position.",
+  "status": "PASS"
+}

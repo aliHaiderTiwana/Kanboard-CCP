@@ -1,0 +1,4 @@
+﻿requirement,id,technique,status,evidence
+FR-11,RG-01,Regression smoke,PASS,RG-01.json
+FR-29,RG-02,Regression smoke,PASS,RG-02.json
+FR-54,RG-03,Regression smoke,PASS,RG-03.json

@@ -1,0 +1,65 @@
+﻿SRS ID,Requirement or target,SRS acceptance check or measurement,Direct case IDs,Evidence status,Mapped cases,Pass,Fail,Review
+FR-01,The system shall authenticate local accounts using their stored credentials.,"Sign in with a valid password, then retry in a fresh session with a wrong password. Only the first attempt grants access.","SYS-01, SYS-05, Firefox-1",Supported,3,3,0,0
+FR-02,An administrator shall be able to create groups and assign users.,Add Ali to two groups. Both memberships appear on review.,None,No linked check,0,0,0,0
+FR-03,The system shall restrict group administration to administrators.,An application manager cannot add a user to a group. Membership stays unchanged.,None,No linked check,0,0,0,0
+FR-04,Administrators and application managers shall be able to create team projects.,Create one as each role. A standard user cannot create a team project.,None,No linked check,0,0,0,0
+FR-05,Any signed-in user shall be able to create a personal project.,A standard user creates Private QA and can reopen it.,None,No linked check,0,0,0,0
+FR-06,Only the owner and administrators shall have access to a personal project.,An unrelated member cannot view Private QA. Both the owner and administrator can.,None,No linked check,0,0,0,0
+FR-07,A project manager shall be able to configure the project and view its reports.,Change a project setting and open an analytics report as its manager.,None,No linked check,0,0,0,0
+FR-08,A project member shall be able to create tasks on the board.,Create Review as a member and confirm the new card appears.,UAT-01,Limited role evidence,1,1,0,0
+FR-09,A project viewer shall have read-only access to tasks and the board.,View Review as a viewer. Attempts to edit or move it leave its data unchanged.,"VIEW-edit-1, VIEW-move-1, VIEW-edit-2, VIEW-move-2, VIEW-edit-3, VIEW-move-3, VIEW-edit-4, VIEW-move-4, VIEW-edit-5, VIEW-move-5",Review edit notes,10,10,0,0
+FR-10,Only administrators shall be able to change application settings.,An administrator saves a setting. An application manager cannot change it.,None,No linked check,0,0,0,0
+FR-11,The board shall support moving a card between columns.,Drag Review from Backlog to Doing. Refresh and find it once in Doing.,"BB-12, RG-01, UAT-04, Firefox-3","Move supported, browser review",4,3,0,1
+FR-12,A column shall display a red warning when it reaches its configured task limit.,Set the limit to two. Compare one card with two cards. The warning appears at two.,"BVA-01, BVA-02",Failed at two,2,1,1,0
+FR-13,The system shall apply the active project filter to task views.,Filter for one assignee and compare the board and list. Neither shows another assignee’s tasks.,None,No linked check,0,0,0,0
+FR-14,Users shall be able to collapse and expand cards.,Toggle the display twice. The original detail level returns without losing any cards.,None,No linked check,0,0,0,0
+FR-15,Users shall be able to collapse a swimlane independently.,Collapse Release 2. Release 1 stays visible. Expand Release 2 to recover its cards.,None,No linked check,0,0,0,0
+FR-16,The default swimlane shall appear first.,Add two lanes and reload. The default remains above both.,None,No linked check,0,0,0,0
+FR-17,A new card shall display its title at the bottom of the chosen column.,Create Review below two existing cards. Its title appears in position three.,"SYS-02, UAT-01, Firefox-2",Single-card sample,3,3,0,0
+FR-18,The task form shall support a Markdown preview.,Preview **Ready**. The preview shows Ready in bold.,None,No linked check,0,0,0,0
+FR-19,A task shall have at most one category.,Select QA and then Support. Save and confirm that only Support remains.,None,No linked check,0,0,0,0
+FR-20,The project priority range shall determine the available task priorities.,Check P0 through P3 on a default project. Change the range and reopen the task form.,None,No linked check,0,0,0,0
+FR-21,A task shall retain its selected assignee and tags.,Assign Review to Ali and add two tags. Reopen the task and compare all three values.,UAT-02,Tags by observation,1,1,0,0
+FR-22,The board shall distinguish overdue dates from future dates.,Set one deadline to yesterday and one to tomorrow. The overdue date is red and the future date is black.,None,No linked check,0,0,0,0
+FR-23,The system shall allow a user to duplicate a task in its project.,Copy Review. The original and a separate copy exist with matching titles and descriptions.,None,No linked check,0,0,0,0
+FR-24,Cross-project duplication shall offer only projects in which the user is a member.,"From Alpha, open the target list. Beta is available and Gamma is absent.",None,No linked check,0,0,0,0
+FR-25,"A cross-project copy shall allow selection of the destination lane, column, category and assignee.",Choose Beta-specific values. The copy uses those values and Alpha retains the original.,None,No linked check,0,0,0,0
+FR-26,A move shall transfer the task using the destination project’s properties.,Move Review to Beta and choose its destination column. The task appears there and leaves Alpha.,None,No linked check,0,0,0,0
+FR-27,The system shall support relationships between tasks in different projects.,Link a task in Alpha to one in Beta. Reopen the source and verify the target link.,None,No linked check,0,0,0,0
+FR-28,Closing an open task shall remove its card from the active board.,Close Review and refresh. Its card disappears. Check its closed status separately.,"UT1-01, UT1-02, UT1-03, UT1-04, UT1-05, WB-01, WB-02, WB-03, BB-13, BB-14, BB-15, IT-03, SYS-03, SYS-04, UAT-05, Firefox-5",Supported,16,16,0,0
+FR-29,Closing a parent shall complete each unfinished subtask.,"Close a parent with one Todo, one In progress and one Done item. All three now show Done.","UT1-01, UT1-02, UT1-03, UT1-04, UT1-05, BB-19, RG-02, UAT-05",Supported by API,8,8,0,0
+FR-30,A configured column-entry rule shall close a task moved into the selected column.,"With the rule enabled, moving to Done closes the task. Repeat on a clean board without the rule and verify the task stays open.",None,No linked check,0,0,0,0
+FR-31,A user shall be able to add a subtask to a task and assign it to a project member.,Add Check totals under Review and assign it to Abdullah. Verify the parent and assignee.,UAT-03,Walkthrough only,1,1,0,0
+FR-32,"Subtasks shall support Todo, In progress and Done states.",Advance a new subtask through all three states and verify each displayed status.,"UT2-01, UT2-02, UT2-03, WB-04, WB-05, WB-06, WB-07, BB-16, BB-17, BB-18, UAT-03",Supported by model and API,11,11,0,0
+FR-33,The system shall preserve the order of subtasks by position.,Put Check totals before Sign off and reload the task. The order remains unchanged.,BB-20,Creation order only,1,1,0,0
+FR-34,Users shall be able to enter estimated and spent hours on a task.,"On a task without subtasks, save 5 estimated and 2 spent. Reopen and verify both values.",None,No linked check,0,0,0,0
+FR-35,The subtask timer shall start when the subtask enters In progress.,Change a Todo item to In progress and check that its timer is running.,None,No linked check,0,0,0,0
+FR-36,A user shall be able to stop and restart a subtask timer.,Stop an active timer and check its state. Restart it and confirm the running indicator.,None,No linked check,0,0,0,0
+FR-37,A user shall be able to correct recorded subtask time manually.,Stop the timer and change spent time to 2 hours. The saved value is 2.,None,No linked check,0,0,0,0
+FR-38,Editing subtask estimates or spent hours shall recalculate the corresponding parent totals.,Enter estimates of 2 and 3 and spent times of 1 and 2. The parent shows 5 estimated and 3 spent.,BB-21,Supported,1,1,0,0
+FR-39,Automatic actions shall apply within their configured project.,Enable a rule in Alpha only. Repeat the triggering event in Beta and confirm no corresponding change.,None,No linked check,0,0,0,0
+FR-40,The system shall support setting a task color from its category.,Map QA to blue. Assign QA to a card and verify the color. An unmapped category does not trigger that rule.,None,No linked check,0,0,0,0
+FR-41,Search shall support the current user as an assignee filter.,Run assignee:me as Ali. Only Ali’s tasks in the search scope appear.,UAT-06,Filter uncorroborated,1,1,0,0
+FR-42,"Search shall combine an assignee, due date and title fragment.",Run assignee:me due:tomorrow Review. Exclude fixtures that fail any one condition.,None,No linked check,0,0,0,0
+FR-43,Notifications shall initially be disabled for a new user.,Open a fresh account’s notification settings before making changes. Delivery is off.,None,No linked check,0,0,0,0
+FR-44,A user shall be able to select web notifications and view unread messages.,Enable web delivery. Have another member trigger a subscribed event and check the unread list.,None,No linked check,0,0,0,0
+FR-45,Users shall be able to restrict notifications by project and task assignment.,Subscribe to assigned tasks in Alpha only. Compare relevant updates in Alpha and Beta. Only Alpha qualifies.,None,No linked check,0,0,0,0
+FR-46,The editor shall suggest users when a mention is typed in a comment or description.,Type @ and part of a member’s name in each editor. The matching member is suggested.,None,No linked check,0,0,0,0
+FR-47,The assignee report shall count open tasks per user.,Give Ali two open tasks and one closed task. His reported count is two.,None,No linked check,0,0,0,0
+FR-48,The column report shall count open tasks by column.,Place two open tasks in Doing and one in Review. Check the respective counts of two and one.,None,No linked check,0,0,0,0
+FR-49,Calendar subscriptions shall provide read-only task information.,Import an enabled feed. A change in the external calendar does not create a Kanboard task.,None,No linked check,0,0,0,0
+FR-50,Activity subscriptions shall require public access and respect feed scope.,"On isolated sample data, enable a project feed. It contains only that project’s activity. Disable access and check that fresh retrieval is blocked.",None,No linked check,0,0,0,0
+FR-51,The createTask operation shall require a title and a project identifier.,Submit a valid pair. Then omit each required parameter in turn and check that neither incomplete request creates a record.,"BB-01, BB-02, BB-03, BB-04, BB-08",Required fields checked,5,5,0,0
+FR-52,Successful creation shall return the new task identifier.,Call createTask with Review and Alpha’s numeric ID. Use the returned ID to retrieve that same task.,BB-05,Supported,1,1,0,0
+FR-53,A failed creation at the procedure level shall return false.,Use a validly formed request that reaches the procedure but fails to save. Check the result and confirm no extra card appears.,ST-08,Static review only,1,0,0,1
+FR-54,The getTask operation shall return task properties for an existing identifier.,Compare the returned title and project ID with the values saved through the browser.,"BB-06, BB-09, BB-10, BB-11, RG-03",Selected fields,5,5,0,0
+FR-55,A lookup that finds no task shall return null.,Query an unused positive ID with an authorized client and inspect the result value.,BB-07,One unused ID,1,1,0,0
+FR-56,"The SQLite configuration shall store users, projects and tasks in the application database.",Create one of each and inspect a consistent test copy of data/db.sqlite. Match the records by ID.,"ST-07, IT-01, IT-02, IT-03",Task row and schema,4,4,0,0
+FR-57,The Docker deployment shall retain application data in a persistent volume.,"Recreate the container with the same data volume. The existing project, member and task remain available.",None,No linked check,0,0,0,0
+FR-58,The deployment shall support a recoverable SQLite backup.,"With writes stopped, copy the database. Restore into an isolated instance of the same version and compare record counts and sample task values.",None,No linked check,0,0,0,0
+NFR-01,Board response p95 at most 2 s,"100 cards, 10 sessions, 1 min warm-up, 5 min measurement.",None,No concurrent test,0,0,0,0
+NFR-02,Preserve 50 tasks on three restarts,"Compare ID, title, state and assignee each time.","REL-1, REL-2, REL-3",Met in restart trial,3,3,0,0
+NFR-03,Zero changes by a viewer,Five edits and five moves with manager verification.,"VIEW-edit-1, VIEW-move-1, VIEW-edit-2, VIEW-move-2, VIEW-edit-3, VIEW-move-3, VIEW-edit-4, VIEW-move-4, VIEW-edit-5, VIEW-move-5",Partial evidence,10,10,0,0
+NFR-04,Four of five new users succeed unaided,"Create, assign and close a card within five minutes.",None,No novice group,0,0,0,0
+NFR-05,All six checks on each selected browser,Specify Firefox and Chromium per SRS. Treat the Chrome comparison separately.,"Firefox-1, Firefox-2, Firefox-3, Firefox-4, Firefox-5, Firefox-6",Browser deviation,6,5,0,1
+NFR-06,Restore a SQLite backup within ten minutes,"Compare task IDs, membership and subtask counts in a clean instance.",None,No timed restore,0,0,0,0

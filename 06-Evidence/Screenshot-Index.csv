@@ -1,0 +1,42 @@
+﻿Capture time,Description,Package path,Original filename
+17:19:09,"Unit / Task suite, initial terminal run",06-Evidence/Screenshots/17-19-09.webp,Screenshot from 2026-12-27 17-19-09.webp
+17:19:29,"Unit / Subtask suite, initial terminal run",06-Evidence/Screenshots/17-19-29.webp,Screenshot from 2026-12-27 17-19-29.webp
+17:36:46,Static / Checklist results,06-Evidence/Screenshots/17-36-46.webp,Screenshot from 2026-12-27 17-36-46.webp
+17:37:14,Unit / Combined execution,06-Evidence/Screenshots/17-37-14.webp,Screenshot from 2026-12-27 17-37-14.webp
+17:37:42,White box / Initial class-coverage interruption,06-Evidence/Screenshots/17-37-42.webp,Screenshot from 2026-12-27 17-37-42.webp
+17:38:22,Black box / BB-01 through BB-21,06-Evidence/Screenshots/17-38-22.webp,Screenshot from 2026-12-27 17-38-22.webp
+17:38:46,Integration / PDO comparisons,06-Evidence/Screenshots/17-38-46.webp,Screenshot from 2026-12-27 17-38-46.webp
+17:39:14,System / HTML workflow,06-Evidence/Screenshots/17-39-14.webp,Screenshot from 2026-12-27 17-39-14.webp
+17:39:55,Fixture / Initial setup block,06-Evidence/Screenshots/17-39-55.webp,Screenshot from 2026-12-27 17-39-55.webp
+17:40:22,"Regression / Move, close and reopen",06-Evidence/Screenshots/17-40-22.webp,Screenshot from 2026-12-27 17-40-22.webp
+17:45:46,Reliability / Successful retry and timings,06-Evidence/Screenshots/17-45-46.webp,Screenshot from 2026-12-27 17-45-46.webp
+17:50:38,Status / Early snapshot before coverage recovery,06-Evidence/Screenshots/17-50-38.webp,Screenshot from 2026-12-27 17-50-38.webp
+17:57:24,Coverage / PHPUnit retry,06-Evidence/Screenshots/17-57-24.webp,Screenshot from 2026-12-27 17-57-24.webp
+17:57:29,Coverage / Final class metrics,06-Evidence/Screenshots/17-57-29.webp,Screenshot from 2026-12-27 17-57-29.webp
+18:20:28,Boundary / Project and column settings,06-Evidence/Screenshots/18-20-28.webp,Screenshot from 2026-12-27 18-20-28.webp
+18:23:12,Boundary / One card,06-Evidence/Screenshots/18-23-12.webp,Screenshot from 2026-12-27 18-23-12.webp
+18:24:26,Boundary / Equality at two,06-Evidence/Screenshots/18-24-26.webp,Screenshot from 2026-12-27 18-24-26.webp
+18:24:45,"Boundary / Equality, wider view",06-Evidence/Screenshots/18-24-45.webp,Screenshot from 2026-12-27 18-24-45.webp
+18:27:18,Boundary / Three cards and red row,06-Evidence/Screenshots/18-27-18.webp,Screenshot from 2026-12-27 18-27-18.webp
+18:37:09,Boundary / Three in progress and one in Done,06-Evidence/Screenshots/18-37-09.webp,Screenshot from 2026-12-27 18-37-09.webp
+18:37:26,"Boundary / Two in progress, four on board",06-Evidence/Screenshots/18-37-26.webp,Screenshot from 2026-12-27 18-37-26.webp
+19:58:31,Acceptance / Alpha members and manager,06-Evidence/Screenshots/19-58-31.webp,Screenshot from 2026-12-27 19-58-31.webp
+20:00:38,Acceptance / Review in Backlog,06-Evidence/Screenshots/20-00-38.webp,Screenshot from 2026-12-27 20-00-38.webp
+20:02:50,Acceptance / Initial assignment,06-Evidence/Screenshots/20-02-50.webp,Screenshot from 2026-12-27 20-02-50.webp
+20:05:18,Acceptance / Child titles before closure,06-Evidence/Screenshots/20-05-18.webp,Screenshot from 2026-12-27 20-05-18.webp
+20:07:16,Acceptance / One card in Ready,06-Evidence/Screenshots/20-07-16.webp,Screenshot from 2026-12-27 20-07-16.webp
+20:08:44,Acceptance / Closed detail,06-Evidence/Screenshots/20-08-44.webp,Screenshot from 2026-12-27 20-08-44.webp
+20:11:20,Acceptance / Assignee form,06-Evidence/Screenshots/20-11-20.webp,Screenshot from 2026-12-27 20-11-20.webp
+20:11:25,Acceptance / Reopened detail,06-Evidence/Screenshots/20-11-25.webp,Screenshot from 2026-12-27 20-11-25.webp
+20:13:00,Acceptance / Children and current filter,06-Evidence/Screenshots/20-13-00.webp,Screenshot from 2026-12-27 20-13-00.webp
+20:17:52,Firefox / Dashboard,06-Evidence/Screenshots/20-17-52.webp,Screenshot from 2026-12-27 20-17-52.webp
+20:20:08,Firefox / Card created,06-Evidence/Screenshots/20-20-08.webp,Screenshot from 2026-12-27 20-20-08.webp
+20:20:39,Firefox / Card moved to Ready,06-Evidence/Screenshots/20-20-39.webp,Screenshot from 2026-12-27 20-20-39.webp
+20:21:32,Firefox / Search match,06-Evidence/Screenshots/20-21-32.webp,Screenshot from 2026-12-27 20-21-32.webp
+20:22:17,Firefox / Closed detail,06-Evidence/Screenshots/20-22-17.webp,Screenshot from 2026-12-27 20-22-17.webp
+20:22:50,Firefox / Sign-in form,06-Evidence/Screenshots/20-22-50.webp,Screenshot from 2026-12-27 20-22-50.webp
+20:28:02,Authorization / Viewer role,06-Evidence/Screenshots/20-28-02.webp,Screenshot from 2026-12-27 20-28-02.webp
+20:29:12,Authorization / Five cards in Backlog,06-Evidence/Screenshots/20-29-12.webp,Screenshot from 2026-12-27 20-29-12.webp
+20:30:51,Authorization / Restricted board view,06-Evidence/Screenshots/20-30-51.webp,Screenshot from 2026-12-27 20-30-51.webp
+20:31:11,Authorization / Task detail,06-Evidence/Screenshots/20-31-11.webp,Screenshot from 2026-12-27 20-31-11.webp
+21:04:40,Status / Summary-based checkpoint,06-Evidence/Screenshots/21-04-40.webp,Screenshot from 2026-12-27 21-04-40.webp
